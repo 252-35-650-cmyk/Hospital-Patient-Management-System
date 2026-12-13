@@ -1,0 +1,5 @@
+bin/
+*.class
+patients.csv
+.DS_Store
+Thumbs.db
